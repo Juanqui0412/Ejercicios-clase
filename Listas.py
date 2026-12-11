@@ -7,6 +7,3 @@ for names in box:
 
 for i in range (5):
     print(i)
-
-
-hola
